@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="es" class="min-h-full scroll-smooth" data-pmiweb-theme="fitline">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="https://cdn.pm-international.com/assets-shared-frontend/company-logos/fitline.svg" />
+    <title>Tienda FitLine</title>
+    
+    <link rel="stylesheet" href="https://cdn.pm-international.com/fitline-shop-web/20260515-2/_next/static/css/60396df3511da4d8.css" crossorigin="anonymous" data-precedence="next" />
+    <link rel="stylesheet" href="https://cdn.pm-international.com/fitline-shop-web/20260515-2/_next/static/css/3df4ce4cf953a844.css" crossorigin="anonymous" data-precedence="next" />
+    <link href="https://cdn.pm-international.com/fitline-shop-web/20260515-2/_next/static/css/c789cfdb96715ddf.css" rel="stylesheet" data-precedence="next" crossorigin="anonymous" />
+    
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="min-h-full">
+    <div class="flex flex-col min-h-screen">
+      <header
+        class="sticky top-0 z-20 flex flex-col items-center bg-white opacity-95"
+        id="fitline-shop-header-container"
+      >
+        <div class="w-full max-w-header" id="fitline-shop-header-content">
+          <div
+            class="py-2 md:pt-3 md:pb-0 px-4 md:px-6 md:border-none flex items-center gap-12"
+          >
+            <div class="flex flex-1 gap-0 md:gap-14">
+              <a href="#">
+                <img
+                  class="h-[48px]"
+                  src="https://cdn.pm-international.com/assets-shared-frontend/company-logos/fitline.svg"
+                  alt="Fitline Logo"
+                />
+              </a>
+              <nav class="hidden md:block items-center md:self-center h-full">
+                <ul class="list-none flex gap-6 items-stretch justify-start">
+                  <li
+                    class="group border-b-sm border-beige-tertiary md:border-none px-0 md:pt-3 md:pb-6 py-4"
+                  >
+                    <ul
+                      class="w-full items-center flex flex-row gap-x-2 justify-between md:hover:text-brand-red"
+                    >
+                      <li>
+                        <a
+                          class="inline-block text-left md:text-md text-xl hover:text-brand-red"
+                          href="#"
+                          >Comprar todo</a
+                        >
+                      </li>
+                      <li>
+                        <button
+                          aria-expanded="false"
+                          aria-controls="nav-submenu-shop-all"
+                          aria-label="Menú Comprar todo "
+                        >
+                          <svg
+                            width="14"
+                            height="8"
+                            viewBox="0 0 14 8"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            class="p-0 md:h-3 md:w-3 w-5 h-5 transition-transform duration-200 md:group-hover:rotate-180 rotate-0"
+                            aria-hidden="true"
+                          >
+                            <path
+                              d="M12.5556 0.777832L7.00001 6.33339L1.44446 0.777832"
+                              stroke="currentColor"
+                              stroke-width="1.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            ></path>
+                          </svg>
+                        </button>
+                      </li>
+                    </ul>
+                    <div
+                      id="nav-submenu-shop-all"
+                      class="md:opacity-0 md:group-hover:opacity-100 md:transition-all md:duration-200"
+                    >
+                      <div
+                        class="md:absolute relative w-full top-full left-0 z-dropdown bg-white border-none md:border-t-sm md:border-solid md:border-primary-border md:shadow-subtle hidden max-md:mt-2 md:pointer-events-auto md:group-hover:block"
+                      >
+                        <div class="w-full relative hidden py-4 md:block">
+                          <ul
+                            class="swiper swiper-initialized swiper-horizontal w-full snap-x snap-mandatory md:px-10 mx-auto flex"
+                            role="menu"
+                          >
+                            <div
+                              class="swiper-wrapper flex flex-row justify-center mx-auto"
+                              style="
+                                transition-duration: 0ms;
+                                transition-delay: 0ms;
+                              "
+                            >
+                              <li
+                                class="swiper-slide shrink-0 mr-4 last:mr-0 md:first:pl-10 snap-start"
+                                role="menuitem"
+                              >
+                                <a
+                                  class="flex flex-col justify-center items-start gap-4 min-w-[200px] w-[200px] text-left min-h-[218px] bg-white rounded-lg font-medium hover:text-brand-red md:text-md text-xl"
+                                  href="#"
+                                >
+                                  <div
+                                    class="relative overflow-hidden h-[200px] w-[200px] object-cover object-center rounded-lg"
+                                  >
+                                    <img
+                                      alt="Suministro óptimo"
+                                      aria-hidden="true"
+                                      loading="lazy"
+                                      decoding="async"
+                                      data-nimg="fill"
+                                      class="inline-block h-full object-cover object-top transition-transform duration-300 ease-in-out hover:scale-110"
+                                      style="
+                                        position: absolute;
+                                        height: 100%;
+                                        width: 100%;
+                                        left: 0;
+                                        top: 0;
+                                        right: 0;
+                                        bottom: 0;
+                                        color: transparent;
+                                      "
+                                      sizes="200px"
+                                      src="https://www.fitline.com/cdnip/fitline-shop-web/20261103-10/assets/imgs/shop-categories/category-optimal-supply.png?width=256&quality=85"
+                                    />
+                                  </div>
+                                  <span class="flex items-start gap-2"
+                                    >Suministro óptimo</span
+                                  > </a
+                                >
+                              </li>
+                              <li
+                                class="swiper-slide shrink-0 mr-4 last:mr-0 md:first:pl-10 snap-start"
+                                role="menuitem"
+                              >
+                                <a
+                                  class="flex flex-col justify-center items-start gap-4 min-w-[200px] w-[200px] text-left min-h-[218px] bg-white rounded-lg font-medium hover:text-brand-red md:text-md text-xl"
+                                  href="#"
+                                >
+                                  <div
+                                    class="relative overflow-hidden h-[200px] w-[200px] object-cover object-center rounded-lg"
+                                  >
+                                    <img
+                                      alt="Necesidades especiales"
+                                      aria-hidden="true"
+                                      loading="lazy"
+                                      decoding="async"
+                                      data-nimg="fill"
+                                      class="inline-block h-full object-cover object-top transition-transform duration-300 ease-in-out hover:scale-110"
+                                      style="
+                                        position: absolute;
+                                        height: 100%;
+                                        width: 100%;
+                                        left: 0;
+                                        top: 0;
+                                        right: 0;
+                                        bottom: 0;
+                                        color: transparent;
+                                      "
+                                      sizes="200px"
+                                      src="https://www.fitline.com/cdnip/fitline-shop-web/20261103-10/assets/imgs/shop-categories/category-special-needs.png?width=256&quality=85"
+                                    />
+                                  </div>
+                                  <span class="flex items-start gap-2"
+                                    >Necesidades especiales</span
+                                  >
+                                </a>
+                              </li>
+                              <li
+                                class="swiper-slide shrink-0 mr-4 last:mr-0 md:first:pl-10 snap-start"
+                                role="menuitem"
+                              >
+                                <a
+                                  class="flex flex-col justify-center items-start gap-4 min-w-[200px] w-[200px] text-left min-h-[218px] bg-white rounded-lg font-medium hover:text-brand-red md:text-md text-xl"
+                                  href="#"
+                                >
+                                  <div
+                                    class="relative overflow-hidden h-[200px] w-[200px] object-cover object-center rounded-lg"
+                                  >
+                                    <img
+                                      alt="Control de peso"
+                                      aria-hidden="true"
+                                      loading="lazy"
+                                      decoding="async"
+                                      data-nimg="fill"
+                                      class="inline-block h-full object-cover object-top transition-transform duration-300 ease-in-out hover:scale-110"
+                                      style="
+                                        position: absolute;
+                                        height: 100%;
+                                        width: 100%;
+                                        left: 0;
+                                        top: 0;
+                                        right: 0;
+                                        bottom: 0;
+                                        color: transparent;
+                                      "
+                                      sizes="200px"
+                                      src="https://www.fitline.com/cdnip/fitline-shop-web/20261103-10/assets/imgs/shop-categories/category-weight-management.png?width=256&quality=85"
+                                    />
+                                  </div>
+                                  <span class="flex items-start gap-2"
+                                    >Control de peso</span
+                                  >
+                                </a>
+                              </li>
+                              <li
+                                class="swiper-slide shrink-0 mr-4 last:mr-0 md:first:pl-10 snap-start"
+                                role="menuitem"
+                              >
+                                <a
+                                  class="flex flex-col justify-center items-start gap-4 min-w-[200px] w-[200px] text-left min-h-[218px] bg-white rounded-lg font-medium hover:text-brand-red md:text-md text-xl"
+                                  href="#"
+                                >
+                                  <div
+                                    class="relative overflow-hidden h-[200px] w-[200px] object-cover object-center rounded-lg"
+                                  >
+                                    <img
+                                      alt="Tienda de fans"
+                                      aria-hidden="true"
+                                      loading="lazy"
+                                      decoding="async"
+                                      data-nimg="fill"
+                                      class="inline-block h-full object-cover object-top transition-transform duration-300 ease-in-out hover:scale-110"
+                                      style="
+                                        position: absolute;
+                                        height: 100%;
+                                        width: 100%;
+                                        left: 0;
+                                        top: 0;
+                                        right: 0;
+                                        bottom: 0;
+                                        color: transparent;
+                                      "
+                                      sizes="200px"
+                                      src="https://www.fitline.com/cdnip/fitline-shop-web/20261103-10/assets/imgs/shop-categories/category-fan-shop.png?width=256&quality=85"
+                                    />
+                                  </div>
+                                  <span class="flex items-start gap-2"
+                                    >Tienda de fans</span
+                                  >
+                                </a>
+                              </li>
+                              <li
+                                class="swiper-slide shrink-0 mr-4 last:mr-0 md:first:pl-10 snap-start"
+                                role="menuitem"
+                              >
+                                <a
+                                  class="flex flex-col justify-center items-start gap-4 min-w-[200px] w-[200px] text-left min-h-[218px] bg-white rounded-lg font-medium hover:text-brand-red md:text-md text-xl"
+                                  href="#"
+                                >
+                                  <div
+                                    class="relative overflow-hidden h-[200px] w-[200px] object-cover object-center rounded-lg"
+                                  >
+                                    <img
+                                      alt="Nuevo"
+                                      aria-hidden="true"
+                                      loading="lazy"
+                                      decoding="async"
+                                      data-nimg="fill"
+                                      class="inline-block h-full object-cover object-top transition-transform duration-300 ease-in-out hover:scale-110"
+                                      style="
+                                        position: absolute;
+                                        height: 100%;
+                                        width: 100%;
+                                        left: 0;
+                                        top: 0;
+                                        right: 0;
+                                        bottom: 0;
+                                        color: transparent;
+                                      "
+                                      sizes="200px"
+                                      src="https://www.fitline.com/cdnip/fitline-shop-web/20261103-10/assets/imgs/shop-categories/category-new.png?width=256&quality=85"
+                                    />
+                                  </div>
+                                  <span class="flex items-start gap-2"
+                                    >Nuevo</span
+                                  >
+                                </a>
+                              </li>
+                              <li
+                                class="swiper-slide shrink-0 mr-4 last:mr-0 md:first:pl-10 snap-start"
+                                role="menuitem"
+                              >
+                                <a
+                                  class="flex flex-col justify-center items-start gap-4 min-w-[200px] w-[200px] text-left min-h-[218px] bg-white rounded-lg font-medium hover:text-brand-red md:text-md text-xl"
+                                  href="#"
+                                >
+                                  <div
+                                    class="relative overflow-hidden h-[200px] w-[200px] object-cover object-center rounded-lg"
+                                  >
+                                    <img
+                                      alt="Promociones"
+                                      aria-hidden="true"
+                                      loading="lazy"
+                                      decoding="async"
+                                      data-nimg="fill"
+                                      class="inline-block h-full object-cover object-top transition-transform duration-300 ease-in-out hover:scale-110"
+                                      style="
+                                        position: absolute;
+                                        height: 100%;
+                                        width: 100%;
+                                        left: 0;
+                                        top: 0;
+                                        right: 0;
+                                        bottom: 0;
+                                        color: transparent;
+                                      "
+                                      sizes="200px"
+                                      src="https://www.fitline.com/cdnip/fitline-shop-web/20261103-10/assets/imgs/shop-categories/category-promotion.png?width=256&quality=85"
+                                    />
+                                  </div>
+                                  <span class="flex items-start gap-2"
+                                    >Promociones</span
+                                  >
+                                </a>
+                              </li>
+                            </div>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                  <li
+                    class="group border-b-sm border-beige-tertiary md:border-none px-0 md:pt-3 md:pb-6 py-4"
+                  >
+                    <ul
+                      class="w-full items-center flex flex-row gap-x-2 justify-between md:hover:text-brand-red"
+                    >
+                      <li>
+                        <a
+                          class="inline-block text-left md:text-md text-xl hover:text-brand-red"
+                          href="#"
+                          >Quiénes somos</a
+                        >
+                      </li>
+                      <li>
+                        <button
+                          aria-expanded="false"
+                          aria-controls="nav-submenu-about-us"
+                          aria-label="Menú Quiénes somos "
+                        >
+                          <svg
+                            width="14"
+                            height="8"
+                            viewBox="0 0 14 8"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            class="p-0 md:h-3 md:w-3 w-5 h-5 transition-transform duration-200 md:group-hover:rotate-180 rotate-0"
+                            aria-hidden="true"
+                          >
+                            <path
+                              d="M12.5556 0.777832L7.00001 6.33339L1.44446 0.777832"
+                              stroke="currentColor"
+                              stroke-width="1.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            ></path>
+                          </svg>
+                        </button>
+                      </li>
+                    </ul>
+                    <div
+                      id="nav-submenu-about-us"
+                      class="md:opacity-0 md:group-hover:opacity-100 md:transition-all md:duration-200"
+                    >
+                      <div
+                        class="md:absolute relative w-full top-full left-0 z-dropdown bg-white border-none md:border-t-sm md:border-solid md:border-primary-border md:shadow-subtle hidden max-md:mt-2 md:pointer-events-auto md:group-hover:block"
+                      >
+                        <div class="w-full relative hidden py-4 md:block">
+                          <ul
+                            class="swiper swiper-initialized swiper-horizontal w-full snap-x snap-mandatory md:px-10 mx-auto flex"
+                            role="menu"
+                          >
+                            <div
+                              class="swiper-wrapper flex flex-row justify-center mx-auto"
+                              style="
+                                transition-duration: 0ms;
+                                transition-delay: 0ms;
+                              "
+                            >
+                              <li
+                                class="swiper-slide shrink-0 mr-4 last:mr-0 md:first:pl-10 snap-start"
+                                role="menuitem"
+                              >
+                                <a
+                                  class="flex flex-col justify-center items-start gap-4 min-w-[200px] w-[200px] text-left min-h-[218px] bg-white rounded-lg font-medium hover:text-brand-red md:text-md text-xl"
+                                  href="#"
+                                >
+                                  <div
+                                    class="relative overflow-hidden h-[200px] w-[200px] object-cover object-center rounded-lg"
+                                  >
+                                    <img
+                                      alt="Ciencia"
+                                      aria-hidden="true"
+                                      loading="lazy"
+                                      decoding="async"
+                                      data-nimg="fill"
+                                      class="inline-block h-full object-cover object-top transition-transform duration-300 ease-in-out hover:scale-110"
+                                      style="
+                                        position: absolute;
+                                        height: 100%;
+                                        width: 100%;
+                                        left: 0;
+                                        top: 0;
+                                        right: 0;
+                                        bottom: 0;
+                                        color: transparent;
+                                      "
+                                      sizes="200px"
+                                      src="https://www.fitline.com/cdnip/fitline-shop-web/20261103-10/assets/imgs/about-us/science.jpeg?width=256&quality=85"
+                                    />
+                                  </div>
+                                  <span class="flex items-start gap-2"
+                                    >Ciencia</span
+                                  >
+                                </a>
+                              </li>
+                              <li
+                                class="swiper-slide shrink-0 mr-4 last:mr-0 md:first:pl-10 snap-start"
+                                role="menuitem"
+                              >
+                                <a
+                                  class="flex flex-col justify-center items-start gap-4 min-w-[200px] w-[200px] text-left min-h-[218px] bg-white rounded-lg font-medium hover:text-brand-red md:text-md text-xl"
+                                  href="#"
+                                >
+                                  <div
+                                    class="relative overflow-hidden h-[200px] w-[200px] object-cover object-center rounded-lg"
+                                  >
+                                    <img
+                                      alt="Acerca de FitLine"
+                                      aria-hidden="true"
+                                      loading="lazy"
+                                      decoding="async"
+                                      data-nimg="fill"
+                                      class="inline-block h-full object-cover object-top transition-transform duration-300 ease-in-out hover:scale-110"
+                                      style="
+                                        position: absolute;
+                                        height: 100%;
+                                        width: 100%;
+                                        left: 0;
+                                        top: 0;
+                                        right: 0;
+                                        bottom: 0;
+                                        color: transparent;
+                                      "
+                                      sizes="200px"
+                                      src="https://www.fitline.com/cdnip/fitline-shop-web/20261103-10/assets/imgs/about-us/brand-page.jpg?width=256&quality=85"
+                                    />
+                                  </div>
+                                  <span class="flex items-start gap-2"
+                                    >Acerca de FitLine</span
+                                  >
+                                </a>
+                              </li>
+                            </div>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                  <li
+                    class="group border-b-sm border-beige-tertiary md:border-none px-0 md:pt-3 md:pb-6 py-4"
+                  >
+                    <ul
+                      class="w-full items-center flex flex-row gap-x-2 justify-between md:hover:text-brand-red"
+                    >
+                      <li>
+                        <button
+                          class="inline-block text-left md:text-md text-xl hover:text-brand-red"
+                        >
+                          Estilo de vida
+                        </button>
+                      </li>
+                      <li>
+                        <button
+                          aria-expanded="false"
+                          aria-controls="nav-submenu-lifestyle"
+                          aria-label="Menú Estilo de vida "
+                        >
+                          <svg
+                            width="14"
+                            height="8"
+                            viewBox="0 0 14 8"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            class="p-0 md:h-3 md:w-3 w-5 h-5 transition-transform duration-200 md:group-hover:rotate-180 rotate-0"
+                            aria-hidden="true"
+                          >
+                            <path
+                              d="M12.5556 0.777832L7.00001 6.33339L1.44446 0.777832"
+                              stroke="currentColor"
+                              stroke-width="1.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            ></path>
+                          </svg>
+                        </button>
+                      </li>
+                    </ul>
+                    <div
+                      id="nav-submenu-lifestyle"
+                      class="md:opacity-0 md:group-hover:opacity-100 md:transition-all md:duration-200"
+                    >
+                      <div
+                        class="md:absolute relative w-full top-full left-0 z-dropdown bg-white border-none md:border-t-sm md:border-solid md:border-primary-border md:shadow-subtle hidden max-md:mt-2 md:pointer-events-auto md:group-hover:block"
+                      >
+                        <div class="w-full relative hidden py-4 md:block">
+                          <ul
+                            class="swiper swiper-initialized swiper-horizontal w-full snap-x snap-mandatory md:px-10 mx-auto flex"
+                            role="menu"
+                          >
+                            <div
+                              class="swiper-wrapper flex flex-row justify-center mx-auto"
+                              style="
+                                transition-duration: 0ms;
+                                transition-delay: 0ms;
+                              "
+                            >
+                              <li
+                                class="swiper-slide shrink-0 mr-4 last:mr-0 md:first:pl-10 snap-start"
+                                role="menuitem"
+                              >
+                                <a
+                                  class="flex flex-col justify-center items-start gap-4 min-w-[200px] w-[200px] text-left min-h-[218px] bg-white rounded-lg font-medium hover:text-brand-red md:text-md text-xl"
+                                  href="#"
+                                >
+                                  <div
+                                    class="relative overflow-hidden h-[200px] w-[200px] object-cover object-center rounded-lg"
+                                  >
+                                    <img
+                                      alt="Recetas"
+                                      aria-hidden="true"
+                                      loading="lazy"
+                                      decoding="async"
+                                      data-nimg="fill"
+                                      class="inline-block h-full object-cover object-top transition-transform duration-300 ease-in-out hover:scale-110"
+                                      style="
+                                        position: absolute;
+                                        height: 100%;
+                                        width: 100%;
+                                        left: 0;
+                                        top: 0;
+                                        right: 0;
+                                        bottom: 0;
+                                        color: transparent;
+                                      "
+                                      sizes="200px"
+                                      src="https://www.fitline.com/cdnip/fitline-shop-web/20261103-10/assets/imgs/lifestyle/recipes.jpg?width=256&quality=85"
+                                    />
+                                  </div>
+                                  <span class="flex items-start gap-2"
+                                    >Recetas</span
+                                  >
+                                </a>
+                              </li>
+                              <li
+                                class="swiper-slide shrink-0 mr-4 last:mr-0 md:first:pl-10 snap-start"
+                                role="menuitem"
+                              >
+                                <a
+                                  class="flex flex-col justify-center items-start gap-4 min-w-[200px] w-[200px] text-left min-h-[218px] bg-white rounded-lg font-medium hover:text-brand-red md:text-md text-xl"
+                                  href="#"
+                                >
+                                  <div
+                                    class="relative overflow-hidden h-[200px] w-[200px] object-cover object-center rounded-lg"
+                                  >
+                                    <img
+                                      alt="Entrenamientos"
+                                      aria-hidden="true"
+                                      loading="lazy"
+                                      decoding="async"
+                                      data-nimg="fill"
+                                      class="inline-block h-full object-cover object-top transition-transform duration-300 ease-in-out hover:scale-110"
+                                      style="
+                                        position: absolute;
+                                        height: 100%;
+                                        width: 100%;
+                                        left: 0;
+                                        top: 0;
+                                        right: 0;
+                                        bottom: 0;
+                                        color: transparent;
+                                      "
+                                      sizes="200px"
+                                      src="https://www.fitline.com/cdnip/fitline-shop-web/20261103-10/assets/imgs/lifestyle/workouts.jpg?width=256&quality=85"
+                                    />
+                                  </div>
+                                  <span class="flex items-start gap-2"
+                                    >Entrenamientos</span
+                                  >
+                                </a>
+                              </li>
+                              <li
+                                class="swiper-slide shrink-0 mr-4 last:mr-0 md:first:pl-10 snap-start"
+                                role="menuitem"
+                              >
+                                <a
+                                  class="flex flex-col justify-center items-start gap-4 min-w-[200px] w-[200px] text-left min-h-[218px] bg-white rounded-lg font-medium hover:text-brand-red md:text-md text-xl"
+                                  href="#"
+                                >
+                                  <div
+                                    class="relative overflow-hidden h-[200px] w-[200px] object-cover object-center rounded-lg"
+                                  >
+                                    <img
+                                      alt="Blogs"
+                                      aria-hidden="true"
+                                      loading="lazy"
+                                      decoding="async"
+                                      data-nimg="fill"
+                                      class="inline-block h-full object-cover object-top transition-transform duration-300 ease-in-out hover:scale-110"
+                                      style="
+                                        position: absolute;
+                                        height: 100%;
+                                        width: 100%;
+                                        left: 0;
+                                        top: 0;
+                                        right: 0;
+                                        bottom: 0;
+                                        color: transparent;
+                                      "
+                                      sizes="200px"
+                                      src="https://www.fitline.com/cdnip/fitline-shop-web/20261103-10/assets/imgs/lifestyle/blogs.jpg?width=256&quality=85"
+                                    />
+                                  </div>
+                                  <span class="flex items-start gap-2"
+                                    >Blogs</span
+                                  >
+                                </a>
+                              </li>
+                            </div>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                  <li
+                    class="group border-b-sm border-beige-tertiary md:border-none px-0 md:pt-3 md:pb-6 py-4"
+                  >
+                    <ul
+                      class="w-full items-center flex flex-row gap-x-2 justify-between md:hover:text-brand-red"
+                    >
+                      <li>
+                        <a
+                          class="inline-block text-left md:text-md text-xl hover:text-brand-red"
+                          href="#"
+                          >Atletas</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+                  <li
+                    class="group border-b-sm border-beige-tertiary md:border-none px-0 md:pt-3 md:pb-6 py-4"
+                  >
+                    <ul
+                      class="w-full items-center flex flex-row gap-x-2 justify-between md:hover:text-brand-red"
+                    >
+                      <li>
+                        <a
+                          class="inline-block text-left md:text-md text-xl hover:text-brand-red"
+                          href="#"
+                          >Club FitLine</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex flex-col flex-grow">
+        <div class="w-full flex flex-col gap-0 relative">
+          <div class="relative box-border md:pb-0 py-0 mb-0 h-full w-full flex items-center justify-center">
+            <div class="relative h-full w-full flex items-center justify-center">
+              <div class="absolute bottom-0 h-full w-full bg-gradient-to-b from-transparent to-[#000000]"></div>
+              <img
+                alt="Banner FitLine"
+                class="w-full h-full max-h-[800px] object-cover object-bottom"
+                src="/img/Fondo1.png"
+              />
+              <div class="absolute inset-0 z-10 flex flex-col items-center justify-center w-full h-full">
+                <div class="w-full max-w-[700px] px-4 pb-12 flex flex-col items-center justify-center">
+                  <div class="flex flex-col gap-5 text-white items-center text-center">
+                    <p class="mt-2 md:mt-0 text-lg md:text-xl font-medium">
+                      Adquiere tu kit de bienestar personal 24 / 7.
+                    </p>
+                    <h2 class="text-[32px] md:text-h2-desktop font-bold">
+                      Dale a tu cuerpo y mente los nutrientes que necesitan al día
+                    </h2>
+                    <p class="-mt-2 md:mt-0 text-lg md:text-xl font-medium">
+                      No te pierdas esta oportunidad.
+                    </p>
+                    <div class="flex gap-5 md:mt-3 flex-wrap justify-center">
+                      <a
+                        class="px-6 md:px-8 min-w-[200px] max-w-full flex items-center justify-center gap-2 disabled:cursor-not-allowed rounded-full font-medium bg-red-700 text-white hover:bg-red-800 transition-colors disabled:border-gray-700 disabled:text-[#868787] disabled:bg-gray-600 h-12 md:h-14"
+                        href="#kit-diurno"
+                      >
+                        Kit Diurno
+                      </a>
+                      <a
+                        class="px-6 md:px-8 min-w-[200px] max-w-full flex items-center justify-center gap-2 disabled:cursor-not-allowed rounded-full font-medium bg-white text-gray-900 hover:bg-gray-200 transition-colors disabled:border-gray-700 disabled:text-[#868787] disabled:bg-gray-600 h-12 md:h-14"
+                        href="#kit-nocturno"
+                      >
+                        Kit Nocturno
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        <svg class="text-gray-100 absolute bottom-0 left-0 right-0" viewBox="0 0 375 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M0 15.5446L20.9375 11.6584C41.5625 7.77229 83.4375 0 125 0C166.562 0 208.438 7.77229 250 9.71537C291.562 11.6584 333.438 7.77229 354.062 5.82922L375 3.88615V38.8615H354.062C333.438 38.8615 291.562 38.8615 250 38.8615C208.438 38.8615 166.562 38.8615 125 38.8615C83.4375 38.8615 41.5625 38.8615 20.9375 38.8615H0V15.5446Z" fill="currentColor"></path>
+        </svg>
+        </div>
+
+        <section class="relative w-full bg-gray-100 scroll-mt-10">
+          <div class="mx-auto px-0 sm:px-0">
+            
+            <div class="text-center max-w-3xl mx-auto mb-10">
+              <h2 class="text-3xl md:text-5xl font-bold text-gray-900 mb-6 tracking-tight">¿Qué contiene el kit de bienestar personal 24 / 7?</h2>
+              <p class="text-lg md:text-xl text-gray-600 leading-relaxed">
+                Una solución práctica dividida en los dos momentos más importantes de tu jornada. Con una tematica diferente en cada mes:
+              </p>
+            </div>
+
+            <div id="kit-diurno" class="flex my-10 mb-20 max-w-[1000px] mx-auto ">
+              
+              <div class="relative bg-gradient-to-br from-[#cd002a] via-[#a8001a] to-[#ff4d4d] rounded-[2.5rem] p-0 md:p-0 shadow-2xl overflow-hidden flex flex-col md:flex-row items-stretch">
+                <!-- Imagen decorativa matutina -->
+                <div class="hidden md:flex items-center justify-center w-1/2 bg-[#fff3e0] rounded-l-[2.5rem] p-12 relative">
+                  <img src="/img/FitLine_Reel_Thumbnail.png" alt="Sol decorativo" class="w-auto h-full object-contain rounded-[2rem] drop-shadow-2xl animate-spin-slow" style="filter: brightness(1.1) contrast(1.1);" />
+                  <div class="absolute top-8 right-8 w-32 h-32 bg-yellow-200 opacity-20 rounded-full blur-2xl animate-pulse"></div>
+                </div>
+                <!-- Contenido principal -->
+                <div class="flex-1 flex flex-col justify-center p-8 md:p-12 relative z-10">
+                  <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-white/30 p-4 rounded-full backdrop-blur-md shadow-inner">
+                      <svg class="w-12 h-12 text-yellow-300 animate-bounce" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                      </svg>
+                    </div>
+                    <div>
+                      <h3 class="text-4xl md:text-5xl font-extrabold mb-1 text-white drop-shadow-lg">En la mañana</h3>
+                      <p class="text-red-100 text-2xl font-light italic opacity-90">Energía y Vitalidad</p>
+                    </div>
+                  </div>
+                  <div class="mb-6">
+                    <span class="inline-flex items-center justify-center bg-white text-[#cd002a] font-bold px-6 py-3 rounded-full text-base md:text-lg shadow-lg border-2 border-yellow-200 animate-fade-in">
+                      15 sobres de FitLine Basics
+                    </span>
+                  </div>
+                  <p class="text-white/95 text-lg md:text-xl leading-relaxed font-medium bg-white/10 rounded-xl p-4 shadow-inner border-l-4 border-yellow-200 animate-fade-in mt-2">
+                    Aporta los <span class="font-bold text-yellow-200">nutrientes esenciales</span>, <span class="font-bold text-yellow-200">vitaminas</span> y <span class="font-bold text-yellow-200">fibras</span> que tu sistema digestivo necesita para arrancar el día con máxima energía y el metabolismo activo.
+                  </p>
+                  <div class="flex gap-3 mt-6">
+                    <span class="inline-flex items-center gap-2 bg-yellow-100/80 text-yellow-800 font-semibold px-4 py-2 rounded-full text-sm shadow-md animate-fade-in">
+                      <svg class="w-5 h-5 text-yellow-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.122-6.545L.488 6.91l6.561-.955L10 0l2.951 5.955 6.561.955-4.756 4.635 1.122 6.545z"/></svg>
+                      Energía diaria
+                    </span>
+                    <span class="inline-flex items-center gap-2 bg-red-100/80 text-red-800 font-semibold px-4 py-2 rounded-full text-sm shadow-md animate-fade-in">
+                      <svg class="w-5 h-5 text-red-500" fill="currentColor" viewBox="0 0 20 20"><path d="M4 13V7a6 6 0 1112 0v6a2 2 0 01-2 2H6a2 2 0 01-2-2z"/></svg>
+                      Metabolismo activo
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="kit-nocturno" class="flex my-10 mb-20 max-w-[1000px] mx-auto">
+              <div class="relative bg-gradient-to-br from-[#004289] via-[#0a2e5c] to-[#1e3a5c] rounded-[2.5rem] p-0 md:p-0 shadow-2xl overflow-hidden flex flex-col md:flex-row items-stretch">
+                <!-- Imagen decorativa nocturna -->
+                <div class="hidden md:flex items-center justify-center w-1/2 bg-[#002244] rounded-l-[2.5rem] p-12 relative">
+                  <img src="/img/FitLine Club Reel Thumbnail.png" alt="Luna decorativa" class="w-auto h-full object-contain rounded-[2rem] drop-shadow-2xl animate-pulse-slow" style="filter: brightness(1.2) contrast(1.1);" />
+                  <div class="absolute top-8 right-8 w-32 h-32 bg-white opacity-10 rounded-full blur-2xl animate-pulse"></div>
+                </div>
+                <!-- Contenido principal -->
+                <div class="flex-1 flex flex-col justify-center p-8 md:p-12 relative z-10">
+                  <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-white/20 p-4 rounded-full backdrop-blur-md shadow-inner">
+                      <svg class="w-12 h-12 text-yellow-300 animate-bounce" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h3 class="text-4xl md:text-5xl font-extrabold mb-1 text-white drop-shadow-lg">En la noche</h3>
+                      <p class="text-blue-100 text-2xl font-light italic opacity-90">Relajación y Regeneración</p>
+                    </div>
+                  </div>
+                  <div class="mb-6">
+                    <span class="inline-flex items-center justify-center bg-white text-[#004289] font-bold px-6 py-3 rounded-full text-base md:text-lg shadow-lg border-2 border-yellow-200 animate-fade-in">
+                      15 sobres de FitLine Restorate
+                    </span>
+                  </div>
+                  <p class="text-blue-50 text-lg md:text-xl leading-relaxed font-medium bg-white/10 rounded-xl p-4 shadow-inner border-l-4 border-yellow-200 animate-fade-in mt-2">
+                    El balance perfecto de minerales esenciales que promueve un <span class="font-bold text-yellow-200">descanso profundo</span>, una óptima <span class="font-bold text-yellow-200">recuperación muscular</span> y la <span class="font-bold text-yellow-200">regeneración</span> de tu cuerpo mientras duermes.
+                  </p>
+                  <div class="flex gap-3 mt-6">
+                    <span class="inline-flex items-center gap-2 bg-yellow-100/80 text-yellow-800 font-semibold px-4 py-2 rounded-full text-sm shadow-md animate-fade-in">
+                      <svg class="w-5 h-5 text-yellow-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.122-6.545L.488 6.91l6.561-.955L10 0l2.951 5.955 6.561.955-4.756 4.635 1.122 6.545z"/></svg>
+                      Sueño reparador
+                    </span>
+                    <span class="inline-flex items-center gap-2 bg-blue-100/80 text-blue-800 font-semibold px-4 py-2 rounded-full text-sm shadow-md animate-fade-in">
+                      <svg class="w-5 h-5 text-blue-500" fill="currentColor" viewBox="0 0 20 20"><path d="M4 13V7a6 6 0 1112 0v6a2 2 0 01-2 2H6a2 2 0 01-2-2z"/></svg>
+                      Recuperación muscular
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="py-10 bg-gray-100">
+              <div class="max-w-[1000px] mx-auto relative overflow-hidden bg-white border border-yellow-200 rounded-3xl p-6 md:p-10 flex flex-col md:flex-row items-center gap-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div class="absolute inset-0 bg-gradient-to-r from-yellow-50/60 to-transparent pointer-events-none"></div>
+                
+                <div class="relative z-10 flex-shrink-0 bg-gradient-to-br from-yellow-100 to-yellow-200 p-5 rounded-2xl shadow-inner border border-yellow-300/50 transform -rotate-3 hover:rotate-0 transition-transform duration-300">
+                  <svg class="w-12 h-12 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"></path>
+                  </svg>
+                </div>
+                
+                <div class="relative z-10 text-center md:text-left flex-grow">
+                  <h4 class="text-2xl font-bold text-gray-900 uppercase tracking-wide mb-2 flex items-center justify-center md:justify-start gap-2">
+                    Obsequio Especial
+                    <svg class="w-5 h-5 text-red-500 animate-pulse" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
+                    </svg>
+                  </h4>
+                  <p class="text-gray-600 text-lg md:text-xl">
+                    <span class="font-bold text-yellow-700 bg-yellow-100/80 px-3 py-1 rounded-lg border border-yellow-200 shadow-sm inline-block mb-2 md:mb-0 md:mr-2">+ 1 Shaker de regalo</span> 
+                    para preparar tus bebidas de forma rápida y llevarlas a donde quieras.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-16 pb-8 bg-white">
+              <div class="relative bg-white rounded-[2.5rem] p-8 md:p-12 shadow-2xl border border-gray-100 overflow-hidden">
+                <div class="absolute top-0 right-0 -mt-16 -mr-16 w-64 h-64 bg-gradient-to-br from-gray-50 to-gray-200 rounded-full blur-3xl opacity-60 pointer-events-none"></div>
+
+                <div class="relative z-10 text-center mb-12">
+                  <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 tracking-tight">
+                    ¿Cómo obtener tu Kit de Bienestar Personal 24/7?
+                  </h3>
+                  <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                    ¡Estás a solo un paso de transformar tu rutina! Si ya estás en esta página, adquirir tu kit es muy sencillo. Elige la opción que mejor se adapte a ti:
+                  </p>
+                </div>
+
+                <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                  
+                  <div class="bg-gray-50 rounded-3xl p-8 border border-gray-200 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col h-full group">
+                    <div class="w-16 h-16 bg-red-100 text-[#cd002a] rounded-2xl flex items-center justify-center mb-6 shadow-sm group-hover:bg-[#cd002a] group-hover:text-white transition-colors duration-300">
+                      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                      </svg>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900 mb-3">Compra directa en línea</h4>
+                    <p class="text-gray-600 mb-8 flex-grow text-lg">
+                      Consigue tu kit de forma rápida y segura presionando el botón que encuentras aquí abajo.
+                    </p>
+                    <a href="#" class="mt-auto w-full inline-flex justify-center items-center px-6 py-4 border border-transparent text-lg font-bold rounded-full text-white bg-[#cd002a] hover:bg-red-800 transition-colors shadow-md hover:shadow-lg">
+                      Comprar Ahora
+                    </a>
+                  </div>
+
+                  <div class="bg-gray-50 rounded-3xl p-8 border border-gray-200 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col h-full group">
+                    <div class="w-16 h-16 bg-blue-100 text-[#004289] rounded-2xl flex items-center justify-center mb-6 shadow-sm group-hover:bg-[#004289] group-hover:text-white transition-colors duration-300">
+                      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                      </svg>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900 mb-3">A través de un Distribuidor</h4>
+                    <p class="text-gray-600 mb-8 flex-grow text-lg">
+                      Si lo prefieres, también puedes adquirir tu caja directamente con cualquiera de nuestros distribuidores independientes autorizados.
+                    </p>
+                    <a href="#" class="mt-auto w-full inline-flex justify-center items-center px-6 py-4 border-2 border-[#004289] text-lg font-bold rounded-full text-[#004289] bg-transparent hover:bg-blue-100 transition-colors shadow-sm hover:shadow-md">
+                      Buscar Distribuidor
+                    </a>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <footer class="w-full relative mt-20">
+          <svg class="text-gray-300" viewBox="0 0 375 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M0 15.5446L20.9375 11.6584C41.5625 7.77229 83.4375 0 125 0C166.562 0 208.438 7.77229 250 9.71537C291.562 11.6584 333.438 7.77229 354.062 5.82922L375 3.88615V38.8615H354.062C333.438 38.8615 291.562 38.8615 250 38.8615C208.438 38.8615 166.562 38.8615 125 38.8615C83.4375 38.8615 41.5625 38.8615 20.9375 38.8615H0V15.5446Z" fill="currentColor"></path>
+          </svg>
+          <div class="relative px-4 lg:px-32 pb-20 bg-gray-300">
+            <div class="max-w-[1200px] m-auto">
+              <div class="hidden lg:block">
+                <div class="flex flex-row items-start gap-16">
+                  <img class="h-[72px] flex-none" src="https://cdn.pm-international.com/assets-shared-frontend/company-logos/fitline_claims.svg" alt="Fitline Logo" />
+                  <div class="max-w-[278px]">
+                    <div class="first:mt-0 mt-6 mb-2">
+                      <div class="flex flex-col gap-2">
+                        <span class="text-md md:text-lg">Productos vendidos</span>
+                        <div class="flex gap-1 rounded-md shadow-md bg-white w-fit px-2">
+                          <div class="flex items-center justify-center px-0.5 py-1 text-xl tracking-widest md:text-2xl lg:text-4xl">1.015.112.306</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="max-w-[278px]">
+                    <p class="text-md-bold">Categorías</p>
+                    <ul class="flex flex-col gap-2 mt-3">
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Suministro óptimo</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Fitness</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Necesidades especiales</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Belleza</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Control de peso</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Tienda de fans</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Nuevo</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Promociones</a></li>
+                    </ul>
+                  </div>
+                  <div class="max-w-[278px]">
+                    <p class="text-md-bold">Empresa</p>
+                    <ul class="flex flex-col gap-2 mt-3">
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Programa Directo al Cliente</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Contacte con nosotros</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Impressum</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Términos y condiciones generales</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Derecho de desistimiento</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Notas sobre protección de datos</a></li>
+                      <li><a class="text-gray-700 hover:text-gray-900" href="#">Código de Conducta Empresarial</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <p class="text-md-bold">Redes sociales</p>
+                    <ul class="mt-3 flex flex-row lg:flex-col gap-2">
+                      <li><a href="#" class="flex flex-row gap-2 flex-nowrap items-center text-gray-700 hover:text-gray-900"><svg xmlns="http://www.w3.org/2000/svg" width="16" viewBox="0 0 17 16" fill="none"><g><path d="M9.69097 15.4062V8.37925H12.0487L12.4024 5.63989H9.69097V3.89121C9.69097 3.09835 9.91023 2.55803 11.0485 2.55803L12.4978 2.55743V0.107251C12.2472 0.0746782 11.3868 0 10.3854 0C8.29434 0 6.86276 1.27638 6.86276 3.61991V5.63989H4.49791V8.37925H6.86276V15.4062H9.69097Z" fill="currentColor"></path></g></svg><span class="hidden lg:block">Facebook</span></a></li>
+                      <li><a href="#" class="flex flex-row gap-2 flex-nowrap items-center text-gray-700 hover:text-gray-900"><svg xmlns="http://www.w3.org/2000/svg" width="16" viewBox="0 0 17 16" fill="none"><g><g><path d="M11.9848 4.22119C11.8241 4.22119 11.6934 4.3519 11.6934 4.51252C11.6934 4.67314 11.8241 4.80385 11.9848 4.80385C12.1454 4.80385 12.2761 4.67316 12.2761 4.51252C12.2761 4.35188 12.1454 4.22119 11.9848 4.22119ZM8.49656 5.41803C7.07247 5.41803 5.91387 6.57664 5.91387 8.00075C5.91387 9.42486 7.07247 10.5835 8.49656 10.5835C9.92068 10.5835 11.0793 9.42488 11.0793 8.00077C11.0793 6.57666 9.92068 5.41803 8.49656 5.41803Z" fill="currentColor"></path><path d="M11.2101 2.00049H5.78939C3.97551 2.00049 2.49981 3.47621 2.49981 5.29013V10.7109C2.49981 12.5248 3.97551 14.0005 5.78939 14.0005H11.2101C13.024 14.0005 14.4997 12.5248 14.4997 10.7109V5.29013C14.4997 3.47621 13.024 2.00049 11.2101 2.00049ZM8.49975 11.2919C6.68488 11.2919 5.20843 9.81537 5.20843 8.00049C5.20843 6.18561 6.68491 4.70916 8.49975 4.70916C10.3146 4.70916 11.7911 6.18563 11.7911 8.00049C11.7911 9.81535 10.3146 11.2919 8.49975 11.2919ZM11.9879 5.51227C11.4366 5.51227 10.988 5.06368 10.988 4.51229C10.988 3.96089 11.4366 3.51228 11.9879 3.51228C12.5393 3.51228 12.9879 3.96087 12.9879 4.51226C12.9879 5.06365 12.5393 5.51227 11.9879 5.51227Z" fill="currentColor"></path></g></g></svg><span class="hidden lg:block">Instagram</span></a></li>
+                      <li><a href="#" class="flex flex-row gap-2 flex-nowrap items-center text-gray-700 hover:text-gray-900"><svg xmlns="http://www.w3.org/2000/svg" width="16" viewBox="0 0 17 16" fill="none"><g clip-path="url(#clip0_7706_11896)"><path d="M16.3424 4.79983C16.3424 4.79983 16.1861 3.6967 15.7049 3.21233C15.0955 2.57483 14.4143 2.5717 14.1018 2.5342C11.8643 2.3717 8.50496 2.3717 8.50496 2.3717H8.49871C8.49871 2.3717 5.13937 2.3717 2.9019 2.5342C2.5894 2.5717 1.90816 2.57483 1.29879 3.21233C0.817543 3.6967 0.66442 4.79983 0.66442 4.79983C0.66442 4.79983 0.501922 6.0967 0.501922 7.39045V8.60295C0.501922 9.8967 0.661295 11.1936 0.661295 11.1936C0.661295 11.1936 0.817543 12.2967 1.29566 12.7811C1.90503 13.4186 2.70502 13.3967 3.06127 13.4655C4.34251 13.5873 8.50184 13.6248 8.50184 13.6248C8.50184 13.6248 11.8643 13.6186 14.1018 13.4592C14.4143 13.4217 15.0955 13.4186 15.7049 12.7811C16.1861 12.2967 16.3424 11.1936 16.3424 11.1936C16.3424 11.1936 16.5018 9.89983 16.5018 8.60295V7.39045C16.5018 6.0967 16.3424 4.79983 16.3424 4.79983ZM6.84873 10.0748V5.57795L11.1706 7.8342L6.84873 10.0748Z" fill="currentColor"></path></g><defs><clipPath id="clip0_7706_11896"><rect width="15.9998" height="16" fill="white" transform="translate(0.501762)"></rect></clipPath></defs></svg><span class="hidden lg:block">YouTube</span></a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="flex flex-row justify-center items-center pt-8 border-t-sm border-t-separator mt-12">
+                  <p class="text-tertiary text-sm">© 2026 FitLine - Todos los derechos reservados.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
